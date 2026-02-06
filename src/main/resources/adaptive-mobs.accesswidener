@@ -1,0 +1,10 @@
+accessWidener v2 named
+
+accessible field net/minecraft/entity/mob/MobEntity goalSelector Lnet/minecraft/entity/ai/goal/GoalSelector;
+accessible field net/minecraft/entity/mob/MobEntity targetSelector Lnet/minecraft/entity/ai/goal/GoalSelector;
+accessible field net/minecraft/entity/ai/goal/GoalSelector goals Ljava/util/Set;
+accessible field net/minecraft/entity/ai/goal/PrioritizedGoal goal Lnet/minecraft/entity/ai/goal/Goal;
+accessible field net/minecraft/entity/ai/goal/PrioritizedGoal priority I
+accessible method net/minecraft/entity/mob/CreeperEntity setFuseSpeed (I)V
+accessible field net/minecraft/entity/mob/CreeperEntity fuseTime I
+accessible field net/minecraft/entity/mob/CreeperEntity currentFuseTime I

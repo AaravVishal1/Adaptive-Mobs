@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.trast.adaptivemobs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "MobEntityMixin",
+    "ZombieEntityMixin",
+    "SkeletonEntityMixin",
+    "CreeperEntityMixin",
+    "SpiderEntityMixin",
+    "EndermanEntityMixin",
+    "GoalSelectorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
